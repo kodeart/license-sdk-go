@@ -48,7 +48,8 @@ type AgentStatus struct {
 // Message.
 const (
 	// ReasonNotActivated: no deployment yet and no activation verdict recorded.
-	ReasonNotActivated = "not_activated"
+	ReasonNotActivated         = "not_activated"
+	ReasonMachineIDUnavailable = "machine_id_unavailable"
 	// ReasonActivationExpired: the server rejected the activation code as expired.
 	ReasonActivationExpired = "activation_code_expired"
 	// ReasonActivationRevoked: the server rejected the activation code as revoked.
